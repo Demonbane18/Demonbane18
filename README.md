@@ -123,11 +123,11 @@
 ## Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Rate Limit Break - Official teaser 2](https://www.youtube.com/watch?v=taUGB41AoqY)
 - [Rate Limit Break - Official Reveal Teaser Trailer](https://www.youtube.com/watch?v=lDz6PqJvEzM)
 - [No API Key? Run OpenAI models on n8n using Your ChatGPT Subscription](https://www.youtube.com/shorts/TXHPQH1mpvM)
 - [Use Your ChatGPT Subscription in n8n &lpar;No API Key Needed&rpar;](https://www.youtube.com/watch?v=03keBknN8gA)
 - [AI Tips and Tricks #1 - Gemini in Chrome](https://www.youtube.com/shorts/l86Smyhw_XY)
-- [Trying out Mixture of Agents on Hermes Desktop [TAGALOG]](https://www.youtube.com/watch?v=daQUTh_UI4w)
 <!-- YOUTUBE:END -->
 
 ➡️ [Watch more videos on Harness Engineer](https://www.youtube.com/@harness.engineer)
